@@ -94,6 +94,7 @@ jobs:
         run: west update --fetch-opt=--filter=tree:0
 
       - name: Limit layer 5 to one horizontal arrow per gesture
+        working-directory: ${{ env.base_dir }}
         run: |
           python3 - <<'PY'
           from pathlib import Path
