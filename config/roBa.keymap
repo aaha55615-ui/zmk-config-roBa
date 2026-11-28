@@ -14,10 +14,10 @@
 &trackball {
     // automouse-layer = <4>;
 
-    // Handle scroll and clicks together through the layer 5 ball action.
-    scroll_clicks {
+    // Handle scroll and arrow keys together through the layer 5 ball action.
+    scroll_arrows {
         layers = <5>;
-        bindings = <&mkp MB2>, <&mkp MB1>, <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+        bindings = <&kp RIGHT_ARROW>, <&kp LEFT_ARROW>, <&msc SCRL_UP>, <&msc SCRL_DOWN>;
         tick = <10>;
         wait-ms = <5>;
         tap-ms = <5>;
