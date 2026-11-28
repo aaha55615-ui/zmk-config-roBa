@@ -14,7 +14,14 @@
 &trackball {
     // automouse-layer = <4>;
 
-    scroll-layers = <5>;
+    // Handle scroll and clicks together through the layer 5 ball action.
+    scroll_clicks {
+        layers = <5>;
+        bindings = <&mkp MB2>, <&mkp MB1>, <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+        tick = <10>;
+        wait-ms = <5>;
+        tap-ms = <5>;
+    };
 
     arrows {
         layers = <3>;
